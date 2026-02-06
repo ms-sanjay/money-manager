@@ -1,0 +1,85 @@
+.categories-page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.summary-badges {
+  display: flex;
+  gap: 16px;
+}
+
+.badge {
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge.income {
+  background: rgba(46, 204, 113, 0.15);
+  color: var(--income);
+}
+
+.badge.expense {
+  background: rgba(231, 76, 60, 0.15);
+  color: var(--expense);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.category-card {
+  padding: 28px;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.category-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--dark-grey);
+}
+
+.category-type {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.category-type.income {
+  background: rgba(46, 204, 113, 0.15);
+  color: var(--income);
+}
+
+.category-type.expense {
+  background: rgba(231, 76, 60, 0.15);
+  color: var(--expense);
+}
+
+.category-amount {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.category-amount.income {
+  color: var(--income);
+}
+
+.category-amount.expense {
+  color: var(--expense);
+}
+
